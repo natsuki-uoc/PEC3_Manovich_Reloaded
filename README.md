@@ -10,6 +10,9 @@ Este ensayo analiza dos casos de hibridación aplicando 'las gafas de Manovich':
 ### Qué es y cómo funciona
 Snapchat es una red social y aplicación de mensajería digital que permite comunicarse mediante fotografías, vídeos y mensajes. Su principal característica es que la comunicación se basa en imágenes y vídeos creados directamente desde la cámara de la aplicación, llamados 'Snaps' o 'Historias'. Además, incorpora herramientas como filtros, lentes de realidad aumentada, stickers, texto, dibujos y efectos que permiten modificar el contenido antes de compartirlo. De esta manera, Snapchat no funciona únicamente como una aplicación para la comunicación por mensajes, sino también como un espacio de creación y edición de contenido audiovisual.
 
+![Snapchat filtro](images/Snapchat_filtro.jpg)
+*Imagen de Stock Catalog en [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Snapchat_filter_%2843252259172%29.jpg) ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.en))*
+
 ### Análisis de la hibridación
 Snapchat es un ejemplo de hibridación porque integra diferentes medios y técnicas digitales en una misma experiencia. En lugar de limitarse a combinar fotografías, vídeos y texto de manera independiente, permite que estos elementos interactúen entre sí mediante las herramientas de edición de la propia aplicación. Por ejemplo, cuando un usuario realiza una fotografía y añade un filtro de realidad aumentada, texto, música o stickers, se produce una transformación del medio original. También puede entenderse desde la perspectiva de la 'remezclabilidad profunda', porque Snapchat no solo mezcla contenidos, sino que incorpora técnicas procedentes de distintos ámbitos, como la fotografía, el vídeo, la animación y la realidad aumentada.
 
@@ -24,6 +27,9 @@ Chrome Music Lab es una plataforma experimental desarrollada por Google que perm
 Dentro de esta plataforma encontramos Song Maker, una herramienta que permite crear composiciones musicales de manera sencilla, sin necesidad de tener conocimientos avanzados de música ni de utilizar instrumentos tradicionales. Su funcionamiento se basa en una cuadrícula donde cada casilla representa una nota musical. El usuario puede seleccionar diferentes casillas para construir melodías, añadir ritmos y experimentar con distintas combinaciones de sonidos. El usuario también puede modificar diferentes aspectos de la composición, como los instrumentos utilizados, el tempo, la duración de las notas y la duración del 'loop'. Además, ofrece la posibilidad de escuchar la creación mientras se modifica, lo que permite comprobar inmediatamente cómo afectan los cambios al resultado musical.
 
 Su función principal es acercar la creación musical a cualquier persona, convirtiendo un proceso que tradicionalmente requiere conocimientos de teoría musical o instrumentos en una actividad accesible e interactiva. También tiene una finalidad educativa, ya que permite comprender visualmente conceptos como el ritmo, la melodía, las escalas y la organización de los sonidos.
+
+![Captura de pantalla de Song Maker](images/Songmaker.png)
+*Captura de Pantalla de [Song Maker](https://musiclab.chromeexperiments.com/Song-Maker/) de Chrome Music Labs (Google)*
 
 ### Análisis de la hibridación
 Song Maker puede considerarse un ejemplo de hibridación porque combina diferentes lenguajes y técnicas que normalmente pertenecen a disciplinas distintas. En este caso, une la música con las artes visuales, el diseño gráfico y la programación informática, creando una herramienta en la que todos estos elementos funcionan de manera conjunta.
