@@ -1,4 +1,6 @@
 # PEC3 Análisis de dos casos de hibridación según Manovich: Snapchat y Song Maker de Chrome Music Lab
+*Natsuki Fujioka - Fecha de entrega: 18/12/26 - Grado de Multimedia*
+
 ## Introducción: Qué es la hibridación
 Lev Manovich plantea el concepto de **hibridación** como la combinación de diferentes medios, interfaces o técnicas para crear una experiencia nueva (Manovich, 2013). Este concepto se diferencia de la multimedia, ya que, en esta última, los diferentes elementos pueden coexistir sin perder su independencia. Por ejemplo, una página web puede combinar vídeos, texto e imágenes, pero estos continúan funcionando como elementos separados. En cambio, en la hibridación, las técnicas y los medios se fusionan internamente, dando lugar a nuevas formas de creación y comunicación que no existirían de la misma manera por separado. 
 
