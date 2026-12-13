@@ -47,5 +47,6 @@ En los dos casos se puede observar que no consiste en juntar diferentes técnica
 
 ## Referencias
 * Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
+* Snapchat. (s. f.). Cómo utilizar Snapchat. https://help.snapchat.com/hc/es-es/articles/7012332815508-Cómo-utilizar-Snapchat
 * Google. (s. f.). Chrome Music Lab. https://musiclab.chromeexperiments.com/
 * Google. (s. f.). Song Maker. https://musiclab.chromeexperiments.com/Song-Maker/
